@@ -1,0 +1,8 @@
+list_buah = ['Mangga', 'Jambu', 'Jeruk', 'Jambu']
+print(list_buah)
+
+del list_buah[1]
+print(list_buah)
+
+del list_buah[0:2]
+print(list_buah)]
